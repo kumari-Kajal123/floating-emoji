@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="login-box">
+            <h2>Login</h2>
+            <form>
+                <div class="name">
+                    <input type="text" placeholder="Username">
+                </div>
+                <div class="email">
+                    <input type="email" placeholder="Enter your email">
+                </div>
+                <div class="email">
+                    <input type="password" placeholder="Password">
+                </div>
+                <div class="btn">
+                    <button>submit</button>
+                </div>
+        </form>
+        </div>
+    </div>
+
+    <script>
+        // emojis which were float on the screen
+        let emojis=['😀' ,'😍','😜','😀','😀','😀','🤩','😀','😃','😄','😁','😆' ,'😅','😂','🤣','🥲','🥹','☺️','😊','😇','🐻','🐼' ]
+        window.onload = function (){
+            let body = document.body;
+            
+            for(let i=0 ; i<22;i++){
+                let emoji = document.createElement('div');
+                emoji.classList.add('emoji');
+                emoji.style.left=`${Math.random()*100}vw`;
+                emoji.style.animationDelay=`${Math.random()*5}s`;
+                emoji.textContent=emojis[ Math.floor(Math.random()*emojis.length)];
+                body.appendChild(emoji);
+
+            }
+        }
+    </script>
+</body>
+</html>
